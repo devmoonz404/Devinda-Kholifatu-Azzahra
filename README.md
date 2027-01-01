@@ -1,78 +1,92 @@
-👋 Hi, I'm Devinda!
+
+<h1 align="center">Hi, I'm Devinda Kholifatu Azzahra 👋</h1>
+
+<h3 align="center">IT Enthusiast | Networking | Cloud Computing</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=IT+Enthusiast;Networking+Explorer;Cloud+Computing+Learner;Always+Learning+Something+New" />
-</p><p align="center">
-  <a href="https://github.com/devmoon404">
-    <img src="https://img.shields.io/badge/GitHub-devmoon404-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Student-TJKT-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge" />
-</p>---
-
-🧑‍💻 About Me
-
-I'm Devinda Kholifatu Azzahra, a vocational high school student majoring in Computer and Network Engineering (TJKT).
-
-I'm interested in exploring technology, especially networking, cloud computing, Linux, and web development.
-
-- 🌐 Exploring Computer Networking
-- ☁️ Learning AWS & Cloud Computing
-- 🐧 Exploring Linux Systems
-- 💻 Learning HTML & CSS
-- 🎨 Creating designs with CorelDRAW
-- 🚀 Building knowledge through hands-on projects
+  <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=Exploring+Technology;Learning+Cloud+Computing;Building+My+IT+Skills" alt="Introduction" />
+</p>
 
 ---
 
-⚡ Tech Stack & Tools
+### 👩‍💻 About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,linux,debian,kali,html,css,windows" />
-</p><p align="center">
-  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" />
-  <img src="https://img.shields.io/badge/CorelDRAW-00A550?style=for-the-badge" />
-</p>---
+I'm a vocational high school student passionate about Information Technology. I enjoy exploring technology, learning new things, and developing practical skills.
 
-📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=devmoon404&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devmoon404&layout=compact&theme=tokyonight&hide_border=true" />
-</p>---
-
-🎯 Currently Exploring
-
-Field| Learning
-☁️ Cloud| AWS Services
-🌐 Networking| MikroTik & Network Configuration
-🐧 Linux| Debian & Linux Administration
-💻 Web| HTML & CSS
-🎨 Design| CorelDRAW
+- 🎓 **School:** SMKS BINA BANGSA DAMPIT
+- 🌐 **Major:** Computer and Network Engineering (TJKT)
+- ☁️ Interested in Cloud Computing and AWS
+- 🖥️ Exploring Networking and IT Infrastructure
+- 🐧 Learning Linux and System Administration
+- 💻 Learning Web Development
+- 🎨 Graphic Design using CorelDRAW
 
 ---
 
-🚀 Projects & Interests
+### 🛠️ Tech Stack & Tools
 
-- ☁️ Cloud Infrastructure Experiments
-- 🌐 Network Configuration Labs
-- 🌱 IoT-based Smart Farming
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,linux,debian,kali,html,css,windows" alt="Tech Stack" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white" />
+  <img src="https://img.shields.io/badge/CorelDRAW-00A550?style=flat-square" />
+</p>
+
+---
+
+### 📚 Skills & Interests
+
+| Category | Technologies |
+|:---|:---|
+| Networking | MikroTik, Network Configuration |
+| Cloud | AWS, EC2, VPC, IAM, S3 |
+| Operating Systems | Linux, Debian, Kali Linux, Windows |
+| Web Development | HTML, CSS |
+| Graphic Design | CorelDRAW |
+
+---
+
+### 🚀 Projects & Exploration
+
+- ☁️ Cloud Infrastructure Projects
+- 🌐 Networking Labs and Configurations
 - 💻 Web Development Projects
 - 🐧 Linux Experiments
 
 ---
 
-📫 Let's Connect
+### 📖 Currently Learning
+
+- Cloud Computing and AWS Services
+- Linux Administration
+- Network Infrastructure
+- Web Development
+- IT Support and Troubleshooting
+
+---
+
+### 🌐 Find Me Online
+
+<p align="left">
+  <a href="https://github.com/devmoonz404">
+    <img src="https://img.shields.io/badge/GitHub-devmoonz404-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/devinda-kholifatu-azzahra?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="DEVINDA - Google Sites https://share.google/LEpx9aJWhkzW6GuUT">
+    <img src="https://img.shields.io/badge/Google_Sites-My_Portfolio-4285F4?style=for-the-badge&logo=google" />
+  </a>
+</p>
+
+---
 
 <p align="center">
-  <a href="https://github.com/devmoon404">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p><p align="center">
   <i>"Learning today, building tomorrow."</i>
-</p><p align="center">
-  ⭐ Thanks for visiting my profile!
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ✨
 </p>
