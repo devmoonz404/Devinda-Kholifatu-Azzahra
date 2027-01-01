@@ -1,104 +1,78 @@
-Hi there, I'm Devinda Kholifatu Azzahra! 👋
+👋 Hi, I'm Devinda!
 
-IT Enthusiast | Networking | Cloud Computing
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=IT+Enthusiast;Networking+Explorer;Cloud+Computing+Learner;Always+Learning+Something+New" />
+</p><p align="center">
+  <a href="https://github.com/devmoon404">
+    <img src="https://img.shields.io/badge/GitHub-devmoon404-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Student-TJKT-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge" />
+</p>---
 
-Welcome to my GitHub profile!
+🧑‍💻 About Me
 
-I'm a Vocational High School student majoring in Computer and Network Engineering (TJKT), interested in exploring the world of Information Technology.
+I'm Devinda Kholifatu Azzahra, a vocational high school student majoring in Computer and Network Engineering (TJKT).
 
-I enjoy learning about computer networks, cloud infrastructure, Linux systems, and web development. I'm always curious about how technology works and how it can be used to solve real-world problems.
+I'm interested in exploring technology, especially networking, cloud computing, Linux, and web development.
 
----
-
-👩‍💻 About Me
-
-- 🎓 Computer and Network Engineering (TJKT) Student
-- 🌐 Interested in Networking and IT Infrastructure
-- ☁️ Learning Cloud Computing with AWS
-- 🐧 Exploring Linux and System Administration
-- 💻 Learning Web Development with HTML & CSS
-- 🎨 Exploring Graphic Design using CorelDRAW
-- 🚀 Always learning and developing new skills
-
----
-
-🛠️ Skills & Technologies
-
-Networking & Infrastructure
-
-- MikroTik
-- Computer Networking
-- Network Configuration
-
-Cloud Computing
-
-- Amazon Web Services (AWS)
-- Amazon EC2
-- Amazon VPC
-- AWS IAM
-- Amazon S3
-
-Operating Systems
-
-- Linux
-- Debian
-- Kali Linux
-- Windows
-
-Web Development
-
-- HTML
-- CSS
-
-Graphic Design
-
-- CorelDRAW
-- Vector Design
-- Graphic Design
+- 🌐 Exploring Computer Networking
+- ☁️ Learning AWS & Cloud Computing
+- 🐧 Exploring Linux Systems
+- 💻 Learning HTML & CSS
+- 🎨 Creating designs with CorelDRAW
+- 🚀 Building knowledge through hands-on projects
 
 ---
 
-📚 Currently Learning
+⚡ Tech Stack & Tools
 
-- Cloud Computing and AWS Services
-- Linux Administration
-- Network Infrastructure
-- Web Development
-- IT Infrastructure Management
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,linux,debian,kali,html,css,windows" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" />
+  <img src="https://img.shields.io/badge/CorelDRAW-00A550?style=for-the-badge" />
+</p>---
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=devmoon404&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devmoon404&layout=compact&theme=tokyonight&hide_border=true" />
+</p>---
+
+🎯 Currently Exploring
+
+Field| Learning
+☁️ Cloud| AWS Services
+🌐 Networking| MikroTik & Network Configuration
+🐧 Linux| Debian & Linux Administration
+💻 Web| HTML & CSS
+🎨 Design| CorelDRAW
 
 ---
 
-🚀 Projects & Exploration
+🚀 Projects & Interests
 
-Here are some areas I'm interested in exploring and developing:
-
-- ☁️ Cloud Infrastructure Projects
-- 🌐 Networking Labs and Configurations
-- 💻 Simple Web Development Projects
+- ☁️ Cloud Infrastructure Experiments
+- 🌐 Network Configuration Labs
 - 🌱 IoT-based Smart Farming
+- 💻 Web Development Projects
 - 🐧 Linux Experiments
 
 ---
 
-🎯 My Goals
+📫 Let's Connect
 
-- Improve my technical skills in networking and cloud computing.
-- Gain practical experience in IT infrastructure.
-- Build useful projects and document my learning journey.
-- Keep exploring new technologies and opportunities.
-
----
-
-📫 Connect With Me
-
-- GitHub: "My GitHub Profile" (https://github.com/)
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your Email]
-
----
-
-✨ A Little Reminder
-
-"Never stop learning, because technology never stops evolving."
-
-Thanks for visiting my profile! 🚀
+<p align="center">
+  <a href="https://github.com/devmoon404">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p><p align="center">
+  <i>"Learning today, building tomorrow."</i>
+</p><p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
